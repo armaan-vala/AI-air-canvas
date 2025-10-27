@@ -205,3 +205,24 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env
+
+# Video files
+# We ignore all video files because they are large.
+# We will ONLY upload the demo.gif manually.
+*.mp4
+*.avi
+
+# IDE files
+.vscode/
+.idea/
